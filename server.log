@@ -1,0 +1,14 @@
+INFO:     Will watch for changes in these directories: ['/home/narendrakumar/Documents/DriveD/python coding/semantic-search']
+INFO:     Uvicorn running on http://127.0.0.1:8004 (Press CTRL+C to quit)
+INFO:     Started reloader process [169389] using WatchFiles
+INFO:     Started server process [169399]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:56788 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56804 - "GET /api/v1/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56818 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:42406 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:42406 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51808 - "GET / HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:57136 - "GET /api/v1/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:41444 - "GET /api/v1/health HTTP/1.1" 200 OK
